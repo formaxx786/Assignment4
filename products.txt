@@ -1,0 +1,3 @@
+Orange | 50.0
+Apple | 150.0
+Kiwi | 100.0
